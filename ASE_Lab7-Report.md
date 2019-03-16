@@ -3,7 +3,8 @@
 Develop customer CRUD API using MEAN Stack
 ## Design/Implementation
 We have followed below steps to successfully complete this lab assignment:
-### Step -1: We make sure all the pre-requisites are ready before start of the project and below are the technologies/languages used:	
+### Step -1: 
+We make sure all the pre-requisites are ready before start of the project and below are the technologies/languages used:	
 1.	WebStorm IDE
 2.	Node
 3.	Npm
