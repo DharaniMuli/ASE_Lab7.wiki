@@ -142,7 +142,7 @@ We have created code under components.html files to display the data on the fron
 # Team Contribution
 ## Dharani (Class ID-18): 
 1.	Created MongoDB account and established its connection
-2.	Implemented “Add” and “Listing” functionalities and also created interactive commands for the same.
+2.	Implemented “Add” and “Listing” functionalities.
 3.	Contributed in the creation of Wiki page, report and lab submission.
 ## Chakra Pavan Kumar Kota(Class ID-13): 
 1.	Helped in resolving issues while connecting to MongoDB and saving data.
