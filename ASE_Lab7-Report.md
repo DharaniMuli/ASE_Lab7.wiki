@@ -30,55 +30,69 @@ c.	Choose connection method “Connect your Application” as we are planning to
 d.	Click on “Collections” and Provide DB name and name of collection.
  
 
-### Step-2: As we are using Angular, we should create project using command “ ng new DPCustomerProject” and Using this command I have created components : 
+### Step-2:
+ As we are using Angular, we should create project using command “ ng new DPCustomerProject” and Using this command I have created components : 
 ng g c components/customerlist
-### Step-3:  We have done the required configurations for components in the app.routing.module.ts file
-### Step-4:  We have written below html code for Customer list, Adding Customer, Editing and Deleting Customer:
+### Step-3:  
+We have done the required configurations for components in the app.routing.module.ts file
+### Step-4: 
+ We have written below html code for Customer list, Adding Customer, Editing and Deleting Customer:
  
 
  
 
  
-### Step-5:  Now we did the configuration of HTMLClientModule by importing the HTTPClientModule inside the app.module.ts file.
+### Step-5: 
+ Now we did the configuration of HTMLClientModule by importing the HTTPClientModule inside the app.module.ts file.
 ### Step-6: Inside the src>>app folder we have created a file called customer.ts and add the following code to create a model at the front end
 
 
 
 
  
-### Step-7: Create angular service file by using the command “ng g service customerservice” and then imported this service file into app.module.ts. In this service we have written code that will send HTTP post request with the data to  the Node.js server and save the data into MongoDB database.
+### Step-7:
+ Create angular service file by using the command “ng g service customerservice” and then imported this service file into app.module.ts. In this service we have written code that will send HTTP post request with the data to  the Node.js server and save the data into MongoDB database.
  
 We have defined out backend API URI but we haven’t created any backend yet in the initial stage but later we have done that.
 
 
 
-### Step-8: Create addCustomer function inside the createcustomer.component.ts file
+### Step-8:
+ Create addCustomer function inside the createcustomer.component.ts file
  
 Here, we have defined the function and also imported the customerservice.service.ts file. Instantiate the object inside the.
 
-### Step-9: Inside the angular root folder, create backendAPI folder and go inside that folder. Remember, it will be a completely separate project from Angular. So its node_modules are different from an Angular.
+### Step-9: 
+Inside the angular root folder, create backendAPI folder and go inside that folder. Remember, it will be a completely separate project from Angular. So its node_modules are different from an Angular.
 Open the terminal inside the backendAPI folder and type the following command : npm init
 which will create package.json file and also installed the nodemodeules by using the command: npm install.
-### Step-10: Now, inside the api folder, create one file called the server.js file where in it contains the code to connect with port number 3000
+
+### Step-10: 
+Now, inside the api folder, create one file called the server.js file where in it contains the code to connect with port number 3000
  
-### Step-11: Next thing is to connect MongoDB database with our node.js application.To achieve that we have created one file called db.js inside backendAPI root project folder. Written the following code inside the db.js file.
+### Step-11: 
+Next thing is to connect MongoDB database with our node.js application.To achieve that we have created one file called db.js inside backendAPI root project folder. Written the following code inside the db.js file.
  
-### Step-12: Written the following code inside the server.js file to connect our MongoDB application to the Node.js server.
- 
-
-
-### Step-13: Save our files and go to the terminal and start the node server to check weather we are able to connect to node and database or not
+### Step-12:
+ Written the following code inside the server.js file to connect our MongoDB application to the Node.js server.
  
 
 
+### Step-13: 
+Save our files and go to the terminal and start the node server to check weather we are able to connect to node and database or not
+ 
 
 
 
 
-### Step-14: Now created 2 folders inside the backendAPI root folder called route and models. In the models we have created custoemrmodels.js file and in the route customerroute.js file and we have defined our schema for the customer collection. We have three fields called customer_ID, customer_Name and customer_EmailID.
+
+
+### Step-14:
+ Now created 2 folders inside the backendAPI root folder called route and models. In the models we have created custoemrmodels.js file and in the route customerroute.js file and we have defined our schema for the customer collection. We have three fields called customer_ID, customer_Name and customer_EmailID.
 And created the CRUD code inside the customer.route.js file.
 
-### Step-15: We have created code under components.html files to display the data on the frontend and after running our code using command “ng serve -o” we can view our UI page where in when user add data in the input fields user can view data is getting into table, that says it is also getting added in MongoDB successfully.
+### Step-15: 
+We have created code under components.html files to display the data on the frontend and after running our code using command “ng serve -o” we can view our UI page where in when user add data in the input fields user can view data is getting into table, that says it is also getting added in MongoDB successfully.
 
  
 
